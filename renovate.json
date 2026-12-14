@@ -21,8 +21,9 @@
         "@apollo/server"
       ],
       "enabled": true,
-      "allowedVersions": "^5.0.0",
-      "automerge": false
+      "allowedVersions": "5.5.1",
+      "automerge": false,
+      "description": "The exact version the upstream maintainer upgraded to (5.5.1), so the case matches their fix"
     }
   ]
 }
