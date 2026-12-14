@@ -1,16 +1,25 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended"],
+  "extends": [
+    "config:recommended"
+  ],
+  "forkProcessing": "enabled",
   "dependencyDashboard": false,
-  "baseBranches": ["eval-base"],
+  "baseBranches": [
+    "eval-base"
+  ],
   "packageRules": [
     {
       "description": "Warden eval repo (D-47): only the @apollo/server upgrade the maintainer made upstream",
-      "matchPackageNames": ["*"],
+      "matchPackageNames": [
+        "*"
+      ],
       "enabled": false
     },
     {
-      "matchPackageNames": ["@apollo/server"],
+      "matchPackageNames": [
+        "@apollo/server"
+      ],
       "enabled": true,
       "allowedVersions": "^5.0.0",
       "automerge": false
